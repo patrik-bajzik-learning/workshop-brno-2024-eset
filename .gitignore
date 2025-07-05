@@ -1,0 +1,5 @@
+# Local environment and cloud credentials
+.env
+.env.*
+!.env.example
+local.settings.json

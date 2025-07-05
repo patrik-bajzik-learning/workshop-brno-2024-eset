@@ -1,0 +1,2 @@
+<PackageReference Include="Microsoft.Azure.CognitiveServices.Vision.ComputerVision" Version="7.0.1"  />
+<PackageReference Include="Azure.Storage.Blobs" Version="12.19.1"  />

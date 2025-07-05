@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "image_analyzer": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7138",
+      "launchBrowser": false
+    }
+  }
+}
